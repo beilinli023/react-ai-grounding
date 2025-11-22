@@ -1,0 +1,27 @@
+{
+  "name": "react-ai-grounding",
+  "version": "0.1.0",
+  "description": "Give your AI pair-programmer a visual grounding overlay for React UIs.",
+  "main": "src/index.jsx",
+  "module": "src/index.jsx",
+  "type": "module",
+  "files": [
+    "src"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "react",
+    "ai",
+    "visual-grounding",
+    "overlay",
+    "developer-tools"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "^18.0.0"
+  }
+}
